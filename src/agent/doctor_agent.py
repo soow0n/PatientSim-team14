@@ -1,12 +1,24 @@
 import os
 import logging
 
-from utils import file_to_string, prompt_valid_check
+from utils import file_to_string, prompt_valid_check, strip_leading_parenthetical
 from models import get_response_method, vllm_model_setup, get_answer, get_token_log
 
 
 class DoctorAgent:
-    def __init__(self, max_infs=15, top_k_diagnosis=5, backend_str="gpt4", backend_api_type="gpt_azure",  prompt_dir=None, prompt_file=None, patient_info=None, client_params=None, verbose=False) -> None:
+    def __init__(
+        self,
+        max_infs=15,
+        top_k_diagnosis=5,
+        backend_str="gpt4",
+        backend_api_type="gpt_azure",
+        prompt_dir=None,
+        prompt_file=None,
+        patient_info=None,
+        strip_historical_parenthetical_actions=False,
+        client_params=None,
+        verbose=False,
+    ) -> None:
         self.prompt_dir = prompt_dir
         self.prompt_file = prompt_file
         self.infs = 0  # number of inference calls to the doctor
@@ -15,6 +27,7 @@ class DoctorAgent:
         self.backend = backend_str  # language model backend for doctor agents
         self.backend_api_type = backend_api_type
         self.patient_info = patient_info if patient_info is not None else {}
+        self.strip_historical_parenthetical_actions = strip_historical_parenthetical_actions
         self.client_params = client_params if client_params is not None else {}
         self.verbose = verbose
         
@@ -58,12 +71,20 @@ class DoctorAgent:
                 else:
                     self.token_log["extra_info"][key].append(value)
 
+    def prepare_message_history(self) -> None:
+        if not self.strip_historical_parenthetical_actions:
+            return
+        for message in self.messages[1:]:
+            if message["role"] == "user":
+                message["content"] = strip_leading_parenthetical(message["content"])
+
     def inference(self, question) -> str:
         answer = str()
         if self.infs >= self.max_infs:
             return "Maximum inferences reached"
         self.infs += 1
         self.messages[0]["content"] = self.system_prompt()  # update current turns
+        self.prepare_message_history()
         self.messages.append({"role": "user", "content": f"{question}"})
 
         response = self.client(self.messages, model=self.model, **self.client_params)
@@ -71,4 +92,3 @@ class DoctorAgent:
         self.log_token_usage(response)
         self.messages.append({"role": "assistant", "content": f"{answer}"})
         return answer
-

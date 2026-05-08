@@ -11,7 +11,7 @@ sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from hydra.core.hydra_config import HydraConfig
 from agent.doctor_agent import DoctorAgent
 from agent.patient_agent import PatientAgent
-from utils import file_to_string, save_to_dialogue, set_seed, detect_termination
+from utils import detect_termination, file_to_string, get_dialogue_turn_count, load_behavior_scripts, save_to_dialogue, set_seed
 
 
 class ScenarioLoaderMIMICIV:
@@ -30,6 +30,18 @@ class ScenarioLoaderMIMICIV:
         return self.scenario_dict[id]
 
 
+def resolve_behavior_script_path(behavior_script_file, data_dir):
+    if behavior_script_file is None:
+        return None
+    if os.path.isabs(behavior_script_file) or os.path.exists(behavior_script_file):
+        return behavior_script_file
+
+    data_dir_path = os.path.join(data_dir, behavior_script_file)
+    if os.path.exists(data_dir_path):
+        return data_dir_path
+    return behavior_script_file
+
+
 @hydra.main(config_path="./config", config_name="base", version_base="1.3")
 def main(cfg):
     # Set random seed & create save directory
@@ -45,12 +57,20 @@ def main(cfg):
     logging.info(f"""Patient prompt template:\n\t{file_to_string(os.path.join(cfg.prompt_dir, cfg.data.patient_prompt_file + ".txt"))}""")
     logging.info(f"""Doctor prompt template:\n\t{file_to_string(os.path.join(cfg.prompt_dir, cfg.data.doctor_prompt_file + ".txt"))}""")
 
+    behavior_script_file = resolve_behavior_script_path(cfg.data.get("behavior_script_file"), cfg.data_dir)
+    max_behavior_cues = cfg.data.get("max_behavior_cues")
+    behavior_scripts = load_behavior_scripts(behavior_script_file, max_cues=max_behavior_cues) if behavior_script_file else {}
+    if behavior_script_file:
+        logging.info(f"Load {len(behavior_scripts)} behavior scripts from {behavior_script_file}")
+        logging.info(f"Max behavior cues per patient response: {max_behavior_cues}")
+
     # Pipeline for huggingface models
     num_scenarios = min(cfg.data.num_scenarios, scenario_loader.num_scenarios) if cfg.data.num_scenarios is not None else scenario_loader.num_scenarios
     for _scenario_id in range(0, num_scenarios):
         # Initialize scenarios
         scenario = scenario_loader.get_scenario(id=_scenario_id)
         logging.info(f"\n=== Scenario {_scenario_id} / {num_scenarios} | hadm_id: {scenario['hadm_id']} ===")
+        behavior_script = behavior_scripts.get(str(scenario["hadm_id"]), behavior_scripts.get("__default__"))
 
         # Initialize agents
         patient_agent = PatientAgent(
@@ -64,6 +84,9 @@ def main(cfg):
             personality_type=cfg.patient_agent.persona.personality_type,
             recall_level_type=cfg.patient_agent.persona.recall_level_option,
             dazed_level_type=cfg.patient_agent.persona.dazed_level_option,
+            preserve_parenthetical_actions=cfg.patient_agent.get("preserve_parenthetical_actions", False),
+            behavior_script=behavior_script,
+            keep_behavior_prefix_in_context=cfg.patient_agent.get("keep_behavior_prefix_in_context", False),
             client_params=cfg.patient_agent.params,
             verbose=cfg.experiment.verbose,
         )
@@ -75,6 +98,7 @@ def main(cfg):
             prompt_dir=cfg.prompt_dir,
             prompt_file=cfg.data.doctor_prompt_file,
             patient_info=scenario,
+            strip_historical_parenthetical_actions=cfg.doctor_agent.get("strip_historical_parenthetical_actions", False),
             client_params=cfg.doctor_agent.params,
             verbose=cfg.experiment.verbose,
         )
@@ -108,8 +132,13 @@ def main(cfg):
             time.sleep(1.0)
 
         end_time = time.time()
+        patient_turn_count = sum(1 for turn in dialog_history if turn["role"] == "Patient")
+        doctor_turn_count = sum(1 for turn in dialog_history if turn["role"] == "Doctor") - 1
+        dialogue_turn_count = get_dialogue_turn_count(dialog_history)
         dialog_info = {
             "hadm_id": scenario["hadm_id"],
+            "experiment_name": cfg.experiment.exp_name,
+            "condition_name": cfg.experiment.get("condition_name", "default"),
             "doctor_engine_name": doctor_agent.backend,
             "patient_engine_name": patient_agent.backend,
             "doctor_api_type": doctor_agent.backend_api_type,
@@ -119,7 +148,12 @@ def main(cfg):
             "recall_level_type": patient_agent.patient_profile["recall_level_option"],
             "dazed_level_type":patient_agent.patient_profile["dazed_level_option"],
             "diagnosis": patient_agent.diagnosis,
+            "behavior_script": behavior_script,
+            "behavior_script_file": behavior_script_file,
             "dialog_history": dialog_history,
+            "patient_turn_count": patient_turn_count,
+            "doctor_turn_count": doctor_turn_count,
+            "dialogue_turn_count": dialogue_turn_count,
             "patient_token_log": patient_agent.token_log,
             "doctor_token_log": doctor_agent.token_log,
             "elapsed_time": end_time - start_time,

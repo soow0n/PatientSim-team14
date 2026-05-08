@@ -1,0 +1,19 @@
+defaults:
+  - base
+  - _self_
+
+experiment:
+  condition_name: behavior_script
+  exp_name: behavior_script
+
+data:
+  behavior_script_file: ./data/final_data/dummy_behavior_scripts.json
+  max_behavior_cues: 4
+  doctor_prompt_file: initial_system_doctor_behavior
+
+patient_agent:
+  preserve_parenthetical_actions: false
+  keep_behavior_prefix_in_context: false
+
+doctor_agent:
+  strip_historical_parenthetical_actions: true

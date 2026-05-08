@@ -2,7 +2,7 @@ import os
 import json
 import logging
 
-from utils import file_to_string, prompt_valid_check, process_string
+from utils import apply_behavior_prefix, file_to_string, process_patient_response, process_string, prompt_valid_check
 from models import get_response_method, vllm_model_setup, get_answer, get_token_log
 
 
@@ -19,6 +19,9 @@ class PatientAgent:
         personality_type=None,
         recall_level_type=None,
         dazed_level_type=None,
+        preserve_parenthetical_actions=False,
+        behavior_script=None,
+        keep_behavior_prefix_in_context=False,
         client_params=None,
         verbose=False,
     ):
@@ -27,6 +30,9 @@ class PatientAgent:
         self.backend = backend_str  # language model backend for patient agent
         self.backend_api_type = backend_api_type  # language model backend for patient agent
         self.num_word_sample = num_word_sample
+        self.preserve_parenthetical_actions = preserve_parenthetical_actions
+        self.behavior_script = behavior_script
+        self.keep_behavior_prefix_in_context = keep_behavior_prefix_in_context
         self.client_params = client_params if client_params is not None else {}
         self.verbose = verbose
         
@@ -167,8 +173,14 @@ class PatientAgent:
         answer = str()
         self.messages.append({"role": "user", "content": f"{question}"})
         response = self.client(self.messages, model=self.model, **self.client_params)
-        answer = get_answer(response)
-        answer = process_string(answer)
+        raw_answer = get_answer(response)
+        if self.behavior_script:
+            context_answer = process_string(raw_answer)
+            answer = apply_behavior_prefix(context_answer, self.behavior_script)
+        else:
+            context_answer = process_patient_response(raw_answer, preserve_parentheses=self.preserve_parenthetical_actions)
+            answer = context_answer
         self.log_token_usage(response)
-        self.messages.append({"role": "assistant", "content": f"{answer}"})
+        message_answer = answer if self.keep_behavior_prefix_in_context else context_answer
+        self.messages.append({"role": "assistant", "content": f"{message_answer}"})
         return answer

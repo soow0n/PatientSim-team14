@@ -45,6 +45,147 @@ def process_string(input_string):
     return result
 
 
+def process_patient_response(input_string, preserve_parentheses=False):
+    if preserve_parentheses:
+        step1 = re.sub(r"\*\*[^*]*\*\*", "", input_string)
+        return re.sub(r"\s+", " ", step1).strip()
+    return process_string(input_string)
+
+
+def normalize_behavior_script(behavior_script):
+    if behavior_script is None:
+        return None
+
+    behavior_script = str(behavior_script).strip()
+    if not behavior_script:
+        return None
+
+    if not behavior_script.startswith("("):
+        behavior_script = f"({behavior_script}"
+    if not behavior_script.endswith(")"):
+        behavior_script = f"{behavior_script})"
+    return behavior_script
+
+
+def apply_behavior_prefix(response, behavior_script):
+    behavior_script = normalize_behavior_script(behavior_script)
+    response = str(response).strip()
+    if behavior_script is None:
+        return response
+    if not response:
+        return behavior_script
+    return f"{behavior_script} {response}".strip()
+
+
+def strip_leading_parenthetical(text):
+    text = str(text)
+    stripped = text.lstrip()
+    if not stripped.startswith("("):
+        return text
+
+    depth = 0
+    for index, char in enumerate(stripped):
+        if char == "(":
+            depth += 1
+        elif char == ")":
+            depth -= 1
+            if depth == 0:
+                return stripped[index + 1 :].lstrip()
+    return text
+
+
+def behavior_script_from_row(row, max_cues=None):
+    if "cues" in row:
+        cues = row["cues"]
+        if not isinstance(cues, list):
+            raise ValueError(f"Behavior cue field must be a list: {row}")
+        if max_cues is not None:
+            cues = cues[:max_cues]
+        return "; ".join(str(cue).strip() for cue in cues if str(cue).strip())
+    return row.get("behavior_script", row.get("behavior", row.get("script")))
+
+
+def load_behavior_scripts(behavior_script_file, max_cues=None):
+    if behavior_script_file is None:
+        return {}
+
+    if max_cues in ("null", "", 0):
+        max_cues = None
+    elif max_cues is not None:
+        max_cues = int(max_cues)
+
+    _, ext = os.path.splitext(behavior_script_file)
+    if ext == ".jsonl":
+        rows = load_jsonl(behavior_script_file)
+    else:
+        rows = load_json(behavior_script_file)
+
+    if isinstance(rows, dict):
+        return {str(key): normalize_behavior_script(value) for key, value in rows.items()}
+
+    behavior_scripts = {}
+    for row in rows:
+        if isinstance(row, dict):
+            row_id = row.get("id", row.get("hadm_id", row.get("sample_id")))
+            behavior_script = behavior_script_from_row(row, max_cues=max_cues)
+        elif isinstance(row, (list, tuple)) and len(row) == 2:
+            row_id, behavior_script = row
+        else:
+            raise ValueError(f"Invalid behavior script row: {row}")
+
+        if row_id is None:
+            raise ValueError(f"Behavior script row is missing an id: {row}")
+        behavior_scripts[str(row_id)] = normalize_behavior_script(behavior_script)
+
+    return behavior_scripts
+
+
+def get_dialogue_turn_count(dialog_history):
+    patient_turn_count = 0
+    for turn in dialog_history:
+        if turn["role"] == "Patient":
+            patient_turn_count += 1
+        elif turn["role"] == "Doctor" and detect_termination(turn["content"]):
+            return patient_turn_count
+    return patient_turn_count
+
+
+def extract_doctor_prediction(dialog_history):
+    doctor_prediction = None
+    for utter in dialog_history:
+        if utter["role"] == "Doctor" and detect_termination(utter["content"]):
+            doctor_prediction = utter["content"].lower().split("[ddx]", 1)[-1].strip()
+
+    if doctor_prediction is None:
+        for utter in reversed(dialog_history):
+            if utter["role"] == "Doctor":
+                doctor_prediction = utter["content"].lower()
+                break
+
+    return doctor_prediction or ""
+
+
+def normalize_medical_text(text):
+    return re.sub(r"[^a-z0-9]+", " ", str(text).lower()).strip()
+
+
+DIAGNOSIS_ALIASES = {
+    "cerebral infarction": ["cerebral infarction", "stroke", "cerebrovascular accident", "cva"],
+    "intestinal obstruction": ["intestinal obstruction", "bowel obstruction", "small bowel obstruction", "large bowel obstruction"],
+    "myocardial infarction": ["myocardial infarction", "heart attack", "acute coronary syndrome", "mi"],
+    "pneumonia": ["pneumonia"],
+    "urinary tract infection": ["urinary tract infection", "uti", "pyelonephritis", "cystitis"],
+}
+
+
+def simple_diagnosis_match(prediction, diagnosis):
+    normalized_prediction = normalize_medical_text(prediction)
+    normalized_diagnosis = normalize_medical_text(diagnosis)
+    aliases = DIAGNOSIS_ALIASES.get(normalized_diagnosis, [normalized_diagnosis])
+    padded_prediction = f" {normalized_prediction} "
+    return any(f" {normalize_medical_text(alias)} " in padded_prediction for alias in aliases)
+
+
 def load_config(yaml_file):
     with open(yaml_file, "r") as file:
         config = yaml.safe_load(file)

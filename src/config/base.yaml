@@ -12,6 +12,7 @@ data:
   data_file_name: patient_profile
   num_scenarios: null
   num_word_sample: 10
+  max_behavior_cues: null
   patient_prompt_file: initial_system_patient_w_persona
   doctor_prompt_file: initial_system_doctor
 
@@ -19,6 +20,7 @@ data:
 patient_agent:
   api_type: vllm
   backend: vllm-llama3.3-70b-instruct
+  keep_behavior_prefix_in_context: false
   params:
     temperature: 0.7
     seed: ${experiment.random_seed}
@@ -32,6 +34,7 @@ patient_agent:
 doctor_agent:
   api_type: gpt_azure
   backend: gpt-4o
+  strip_historical_parenthetical_actions: false
   max_infs: 30
   top_k_diagnosis: 5
   params:

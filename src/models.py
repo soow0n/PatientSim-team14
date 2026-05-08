@@ -2,6 +2,7 @@ import os
 import time
 import json
 import datetime
+from types import SimpleNamespace
 from google import genai
 from dotenv import load_dotenv
 
@@ -56,6 +57,34 @@ def get_token_log(response):
     else:
         raise NotImplementedError(f"Fail to extract usage data: {response}")
     return token_usage
+
+
+def build_mock_response(content):
+    return SimpleNamespace(
+        choices=[SimpleNamespace(message=SimpleNamespace(content=content))],
+        usage=SimpleNamespace(prompt_tokens=0, completion_tokens=0, total_tokens=0),
+    )
+
+
+def mock_response(message: list, model="mock", temperature=0, seed=42, **kwargs):
+    system_prompt = message[0]["content"].lower() if message else ""
+
+    if "kind and patient doctor" in system_prompt:
+        return build_mock_response(
+            "[DDX] 1. Intestinal obstruction 2. Cerebral infarction "
+            "3. Myocardial infarction 4. Pneumonia 5. Urinary tract infection"
+        )
+
+    if "imagine you are a patient" in system_prompt:
+        if "weakness" in system_prompt or "numbness" in system_prompt:
+            return build_mock_response("Hi, doctor. My left hand feels weak and hard to use.")
+        if "dyspnea" in system_prompt or "cough" in system_prompt:
+            return build_mock_response("Hi, doctor. I feel short of breath and uncomfortable.")
+        if "abd pain" in system_prompt or "abdominal" in system_prompt:
+            return build_mock_response("Hi, doctor. My belly feels swollen, and I have been vomiting.")
+        return build_mock_response("Hi, doctor. I feel unwell and need help.")
+
+    return build_mock_response("Mock response.")
     
 
 def gpt_azure_response(message: list, model="gpt-4o", temperature=0, seed=42, **kwargs):
@@ -196,5 +225,6 @@ def get_response_method(model):
         "gpt_azure": gpt_azure_response,
         "vllm": vllm_response,
         "genai": gemini_response,
+        "mock": mock_response,
     }
     return response_methods.get(model.split("-")[0], lambda _: NotImplementedError())
