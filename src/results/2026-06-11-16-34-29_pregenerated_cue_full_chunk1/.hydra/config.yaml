@@ -1,0 +1,40 @@
+data_dir: ./data/final_data
+prompt_dir: ./prompts/simulation
+save_dir: outputs
+experiment:
+  exp_name: pregenerated_cue_full_chunk1
+  random_seed: 42
+  total_inferences: 30
+  verbose: true
+  condition_name: pregenerated_cue
+data:
+  data_file_name: _chunk_patient_profile_full_1
+  num_scenarios: null
+  num_word_sample: 10
+  max_behavior_cues: null
+  patient_prompt_file: initial_system_patient_w_persona
+  doctor_prompt_file: initial_system_doctor_behavior
+  use_pregenerated_cue: true
+  nonverbal_cue_file: data/patient_cues_nonverbal_v1.json
+  num_nonverbal_cues: 2
+patient_agent:
+  api_type: vllm
+  backend: vllm-qwen2.5-7b-instruct
+  keep_behavior_prefix_in_context: false
+  params:
+    temperature: 0.7
+    seed: ${experiment.random_seed}
+  persona:
+    cefr_type: null
+    personality_type: null
+    recall_level_option: null
+    dazed_level_option: null
+doctor_agent:
+  api_type: vllm
+  backend: vllm-qwen2.5-7b-instruct
+  strip_historical_parenthetical_actions: true
+  max_infs: 30
+  top_k_diagnosis: 5
+  params:
+    temperature: 1.0
+    seed: ${experiment.random_seed}

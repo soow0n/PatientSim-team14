@@ -1,0 +1,16 @@
+defaults:
+  - base
+  - _self_
+
+experiment:
+  condition_name: pregenerated_cue
+  exp_name: pregenerated_cue
+
+data:
+  use_pregenerated_cue: true
+  nonverbal_cue_file: data/patient_cues_nonverbal_v1.json   # resolved relative to project root
+  num_nonverbal_cues: 2                                      # sample 2–3 cues per turn (2 min, 3 max)
+  doctor_prompt_file: initial_system_doctor_behavior
+
+doctor_agent:
+  strip_historical_parenthetical_actions: true

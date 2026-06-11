@@ -1,0 +1,8 @@
+- experiment.exp_name=behavior_full_chunk0
+- data.data_file_name=_chunk_patient_profile_full_0
+- patient_agent.api_type=vllm
+- patient_agent.backend=vllm-qwen2.5-7b-instruct
+- doctor_agent.api_type=vllm
+- doctor_agent.backend=vllm-qwen2.5-7b-instruct
+- experiment.total_inferences=30
+- doctor_agent.max_infs=30

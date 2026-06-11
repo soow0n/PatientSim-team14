@@ -11,7 +11,7 @@ sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from hydra.core.hydra_config import HydraConfig
 from agent.doctor_agent import DoctorAgent
 from agent.patient_agent import PatientAgent
-from utils import detect_termination, file_to_string, get_dialogue_turn_count, load_behavior_scripts, save_to_dialogue, set_seed
+from utils import detect_termination, file_to_string, get_dialogue_turn_count, load_behavior_scripts, load_nonverbal_cues, save_to_dialogue, set_seed
 
 
 class ScenarioLoaderMIMICIV:
@@ -28,6 +28,17 @@ class ScenarioLoaderMIMICIV:
         if id is None:
             return self.sample_scenario()
         return self.scenario_dict[id]
+
+
+def _resolve_cue_file(cue_file, data_dir):
+    """Resolve nonverbal cue file path: abs → as-is, else try cwd, data_dir, project root."""
+    if os.path.isabs(cue_file) or os.path.exists(cue_file):
+        return cue_file
+    for base in [data_dir, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))]:
+        candidate = os.path.join(base, cue_file)
+        if os.path.exists(candidate):
+            return candidate
+    return cue_file  # fall through; will fail with a clear FileNotFoundError
 
 
 def resolve_behavior_script_path(behavior_script_file, data_dir):
@@ -64,6 +75,15 @@ def main(cfg):
         logging.info(f"Load {len(behavior_scripts)} behavior scripts from {behavior_script_file}")
         logging.info(f"Max behavior cues per patient response: {max_behavior_cues}")
 
+    # Load pregenerated nonverbal cue pool (one list of cues per patient)
+    nonverbal_cue_map = {}
+    if cfg.data.get("use_pregenerated_cue", False):
+        cue_file = cfg.data.get("nonverbal_cue_file")
+        if cue_file:
+            cue_file = _resolve_cue_file(cue_file, cfg.data_dir)
+            nonverbal_cue_map = load_nonverbal_cues(cue_file)
+            logging.info(f"Loaded nonverbal cues for {len(nonverbal_cue_map)} patients from {cue_file}")
+
     # Pipeline for huggingface models
     num_scenarios = min(cfg.data.num_scenarios, scenario_loader.num_scenarios) if cfg.data.num_scenarios is not None else scenario_loader.num_scenarios
     for _scenario_id in range(0, num_scenarios):
@@ -71,6 +91,7 @@ def main(cfg):
         scenario = scenario_loader.get_scenario(id=_scenario_id)
         logging.info(f"\n=== Scenario {_scenario_id} / {num_scenarios} | hadm_id: {scenario['hadm_id']} ===")
         behavior_script = behavior_scripts.get(str(scenario["hadm_id"]), behavior_scripts.get("__default__"))
+        nonverbal_cues = nonverbal_cue_map.get(str(scenario["hadm_id"])) if nonverbal_cue_map else None
 
         # Initialize agents
         patient_agent = PatientAgent(
@@ -86,6 +107,8 @@ def main(cfg):
             dazed_level_type=cfg.patient_agent.persona.dazed_level_option,
             preserve_parenthetical_actions=cfg.patient_agent.get("preserve_parenthetical_actions", False),
             behavior_script=behavior_script,
+            nonverbal_cues=nonverbal_cues,
+            num_nonverbal_cues=cfg.data.get("num_nonverbal_cues", 2),
             keep_behavior_prefix_in_context=cfg.patient_agent.get("keep_behavior_prefix_in_context", False),
             client_params=cfg.patient_agent.params,
             verbose=cfg.experiment.verbose,

@@ -105,6 +105,19 @@ def behavior_script_from_row(row, max_cues=None):
     return row.get("behavior_script", row.get("behavior", row.get("script")))
 
 
+def load_nonverbal_cues(cue_file):
+    """Load pregenerated nonverbal cues from a JSON file.
+
+    Expected format: list of dicts with 'hadm_id' and 'cues' (list of strings).
+    Returns: {hadm_id_str: [cue1, cue2, ...]}
+    """
+    data = load_json(cue_file)
+    if isinstance(data, list):
+        return {str(item["hadm_id"]): item["cues"] for item in data if "cues" in item}
+    # dict keyed by hadm_id
+    return {str(k): v for k, v in data.items()}
+
+
 def load_behavior_scripts(behavior_script_file, max_cues=None):
     if behavior_script_file is None:
         return {}

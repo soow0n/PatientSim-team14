@@ -1,5 +1,6 @@
 import os
 import json
+import random
 import logging
 
 from utils import apply_behavior_prefix, file_to_string, process_patient_response, process_string, prompt_valid_check
@@ -21,6 +22,8 @@ class PatientAgent:
         dazed_level_type=None,
         preserve_parenthetical_actions=False,
         behavior_script=None,
+        nonverbal_cues=None,
+        num_nonverbal_cues=2,
         keep_behavior_prefix_in_context=False,
         client_params=None,
         verbose=False,
@@ -32,6 +35,8 @@ class PatientAgent:
         self.num_word_sample = num_word_sample
         self.preserve_parenthetical_actions = preserve_parenthetical_actions
         self.behavior_script = behavior_script
+        self.nonverbal_cues = nonverbal_cues        # list of pregenerated cue strings for this patient
+        self.num_nonverbal_cues = num_nonverbal_cues
         self.keep_behavior_prefix_in_context = keep_behavior_prefix_in_context
         self.client_params = client_params if client_params is not None else {}
         self.verbose = verbose
@@ -175,9 +180,18 @@ class PatientAgent:
         response = self.client(self.messages, model=self.model, **self.client_params)
         raw_answer = get_answer(response)
         if self.behavior_script:
+            # Pre-generated single fixed script per patient
             context_answer = process_string(raw_answer)
             answer = apply_behavior_prefix(context_answer, self.behavior_script)
+        elif self.nonverbal_cues:
+            # Pre-generated cue pool: sample 2-3 randomly each turn
+            context_answer = process_string(raw_answer)
+            n = random.randint(self.num_nonverbal_cues, min(self.num_nonverbal_cues + 1, len(self.nonverbal_cues)))
+            sampled = random.sample(self.nonverbal_cues, n)
+            prefix = "(" + "; ".join(sampled) + ")"
+            answer = f"{prefix} {context_answer}".strip()
         else:
+            # Self-generated cues (or no cues)
             context_answer = process_patient_response(raw_answer, preserve_parentheses=self.preserve_parenthetical_actions)
             answer = context_answer
         self.log_token_usage(response)

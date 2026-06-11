@@ -1,0 +1,1198 @@
+{
+    "20015836": {
+        "gt": "Intestinal obstruction",
+        "pred": "based on the information you've provided, here are the top five differential diagnoses:\n\n1. **ileus** (a condition where the intestines stop moving properly)\n2. **appendicitis** (inflammation of the appendix)\n3. **gastroenteritis** (infection of the stomach and intestines)\n4. **diverticulitis** (inflammation of diverticula in the colon)\n5. **urinary tract infection (uti)**\n\nwe'll continue to evaluate these possibilities and order any necessary tests to determine the exact cause of your symptoms.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "20041385": {
+        "gt": "Cerebral infarction",
+        "pred": "i understand it might feel that way. let's summarize what we have so far:\n\n- **chief complaint**: numbness and clumsiness on the left side, with muffled speech.\n- **onset**: around 10 pm last night.\n- **location**: left arm, leg, and speech.\n- **duration**: continuous, with worsening over time.\n- **severity**: numbness around a 5, muffled speech around a 5.\n- **alleviating/aggravating factors**: no specific factors noted.\n- **radiation/relieving factors**: no specific factors noted.\n- **timing**: started last night, worsened since then.\n- **severity**: moderate.\n\nbased on this information, the top 5 differential diagnoses include:\n\n1. **stroke**\n2. **transient ischemic attack (tia)**\n3. **peripheral neuropathy**\n4. **cerebellar dysfunction**\n5. **vasculitis**\n\ngiven the symptoms, we need to consider the possibility of a stroke or tia, which require immediate evaluation. please let me know if you need any assistance or have any questions.",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "20098012": {
+        "gt": "Pneumonia",
+        "pred": "thank you for that information. based on what you’ve shared, here are some potential differential diagnoses to consider:\n\n1. **hiv-associated cardiovascular disease**\n2. **pneumonia-related symptoms**\n3. **medication side effects** (norvir, truvada, reyataz)\n4. **musculoskeletal pain** (related to hiv)\n5. **chronic fatigue** (possibly related to hiv or other factors)",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "20118599": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for sharing that information. based on what you've described, some possible differential diagnoses include:\n\n1. postural hypotension\n2. vestibular disorder\n3. medication side effects\n4. cerebrovascular accident (stroke) sequelae\n5. neurological conditions like parkinson's disease or multiple sclerosis",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "20488618": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "appendicitis, kidney stones, gastroenteritis, pancreatitis, urinary tract infection",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "20495943": {
+        "gt": "Intestinal obstruction",
+        "pred": "based on the information you've provided, here are the top five differential diagnoses:\n\n1. **irritable bowel syndrome (ibs)**\n2. **gastroenteritis**\n3. **peptic ulcer disease**\n4. **appendicitis**\n5. **gallbladder issues**\n\nit's important to get evaluated by a healthcare provider soon to determine the exact cause of your symptoms.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "20854204": {
+        "gt": "Intestinal obstruction",
+        "pred": "based on the information you've provided, some possible differential diagnoses include:\n\n1. postoperative complications\n2. adhesions or obstruction in the remaining bowel\n3. gastrointestinal infection\n4. irritable bowel syndrome (ibs)\n5. psychological factors or stress-related symptoms\n\ngiven your history and current symptoms, we will need to conduct further evaluation. is there anything else you'd like to add before we proceed?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "20890047": {
+        "gt": "Intestinal obstruction",
+        "pred": "appendicitis, gastroenteritis, irritable bowel syndrome, gastric ulcer, gallbladder issues",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "20940058": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "okay. based on the information you've provided, here are some potential causes for your symptoms:\n\n1. **medication side effects**: the combination of medications for your legs, heart, and bladder could be causing side effects.\n2. **infection**: given the recent onset of symptoms and possible fever, an infection (such as a urinary tract infection due to cephalexin) could be a factor.\n3. **dehydration**: with confusion and weakness, dehydration could also be contributing.\n4. **electrolyte imbalance**: medications and conditions affecting your heart could lead to electrolyte imbalances.\n5. **neurological issues**: confusion and weakness could be related to neurological causes.\n\nwe will need to do some further evaluation to pinpoint the exact cause. is there anything else you'd like to add or any concerns you have?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "20963933": {
+        "gt": "Pneumonia",
+        "pred": "based on what you've told me so far, here are some potential causes for your symptoms:\n\n1. respiratory infection or pneumonia\n2. gastroesophageal reflux disease (gerd)\n3. anxiety or panic attack\n4. musculoskeletal pain\n5. heart-related issues, though less likely given the symptoms described",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "21025648": {
+        "gt": "Myocardial infarction",
+        "pred": "based on the information you've provided, here are the top five differential diagnoses:\n\n1. **angina pectoris**\n2. **myocardial infarction (heart attack)**\n3. **esophageal spasm**\n4. **musculoskeletal pain**\n5. **gastroesophageal reflux disease (gerd)**\n\ngiven the nature of your symptoms, it's important we proceed with caution. would you like to go to the hospital for further evaluation?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "21031714": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for sharing that information. based on what you've described, some possible differential diagnoses include:\n\n1. **vasovagal syncope**\n2. **postural orthostatic tachycardia syndrome (pots)**\n3. **migraine**\n4. **neurological disorder**\n5. **transient ischemic attack (tia)**\n\ngiven your symptoms and history, we will need to do further evaluation to determine the exact cause. would you like to discuss this more or have any questions?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "21114179": {
+        "gt": "Myocardial infarction",
+        "pred": "thank you for sharing that. based on the information you've provided, here are some possible causes for your symptoms:\n\n1. **angina** (chest pain due to reduced blood flow to the heart)\n2. **aortic dissection** (tearing of the inner layer of the aorta)\n3. **pulmonary embolism** (blockage in a lung artery)\n4. **pericarditis** (inflammation of the sac surrounding the heart)\n5. **costochondritis** (inflammation of the cartilage connecting the ribs to the breastbone)\n\nwe'll need to do some further tests to determine the exact cause. is there anything else you'd like to add or any questions you have?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "21269586": {
+        "gt": "Myocardial infarction",
+        "pred": "based on the information you've provided, some potential differential diagnoses include acute coronary syndrome, angina pectoris, myocardial infarction, pulmonary embolism, and pleurisy. further evaluation will be needed to determine the exact cause.",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "21396744": {
+        "gt": "Pneumonia",
+        "pred": "i understand it's confusing. let's summarize what we have so far:\n\n- **onset:** sudden, started after a colonoscopy.\n- **location:** feel weak, dizzy, and lightheaded.\n- **duration:** started in the morning, symptoms are worse in the morning and improve later in the day.\n- **alleviating/aggravating factors:** no specific alleviating factors noted; symptoms worsen without clear triggers.\n- **radiation/relieving factors:** no radiation or relieving factors mentioned.\n- **severity:** mild to moderate.\n\nbased on this information, the top 5 differential diagnoses include:\n1. postural hypotension\n2. dehydration\n3. medication side effects\n4. vestibular disorder\n5. early post-colonoscopy complication\n\nwe'll discuss these further once we have more details. is there anything else you'd like to add?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "21413034": {
+        "gt": "Pneumonia",
+        "pred": "thank you for sharing that. based on the information you've provided, here are some possible causes for your symptoms:\n\n1. acute exacerbation of copd\n2. asthma\n3. pulmonary infection (such as pneumonia)\n4. heart failure\n5. gastroesophageal reflux disease (gerd) affecting your breathing",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "21413379": {
+        "gt": "Myocardial infarction",
+        "pred": "based on the information you've provided, here are the top five differential diagnoses for your symptoms:\n\n1. gastroesophageal reflux disease (gerd)\n2. angina pectoris\n3. musculoskeletal chest pain\n4. peptic ulcer disease\n5. costochondritis\n\ngiven the combination of chest pain, upper abdominal pain, nausea, and vomiting, it would be important to rule out cardiac causes first. please let me know if you have any more questions or concerns.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "21458984": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for sharing that. based on the information you've provided, here are some possible causes for your symptoms:\n\n1. stroke\n2. transient ischemic attack (tia)\n3. vertebrobasilar insufficiency\n4. multiple sclerosis\n5. peripheral neuropathy",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "21497511": {
+        "gt": "Myocardial infarction",
+        "pred": "thank you for sharing that. based on the information you've provided, here are some possible causes for your symptoms:\n\n1. gastroesophageal reflux disease (gerd)\n2. anxiety or panic attack\n3. musculoskeletal chest pain\n4. costochondritis\n5. aortic dissection (though less likely given your history)\n\ngiven your age and the recent onset of symptoms, we'll consider gerd and anxiety as high on the list. we may need to do some further evaluation, but for now, let's monitor how you feel. do you have any upcoming plans or stressors that might be contributing to your symptoms?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "21689125": {
+        "gt": "Pneumonia",
+        "pred": "based on the information you've provided, the top differential diagnoses include:\n\n1. **pulmonary embolism**: given the chest pain and shortness of breath, especially if the pain is worse when lying down and better when sitting up.\n2. **acute coronary syndrome**: chest pain, shortness of breath, and the presence of risk factors like age, sex, and symptoms worsening with exertion.\n3. **asthma exacerbation**: considering the chest tightness, shortness of breath, and the need to clear your throat frequently.\n4. **gastroesophageal reflux disease (gerd)**: the chest pain might be related to acid reflux, which can also cause throat clearing.\n5. **pneumonia**: given the chest pain, shortness of breath, and other systemic symptoms like dizziness and a dry cough.\n\ngiven the severity of your symptoms, it's crucial to seek immediate medical attention at the hospital.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "21806966": {
+        "gt": "Pneumonia",
+        "pred": "based on the information you've provided, here are the top five differential diagnoses:\n\n1. chronic obstructive pulmonary disease (copd)\n2. angina pectoris\n3. gastroesophageal reflux disease (gerd)\n4. anxiety or depression\n5. cardiac arrhythmia",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "21989543": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "thank you for sharing that information. based on what you've described, some possible diagnoses include:\n\n1. appendicitis\n2. gastroenteritis\n3. urinary tract infection\n4. diverticulitis\n5. irritable bowel syndrome (ibs)\n\ngiven your symptoms, we'll need to do some tests to narrow down the possibilities. would you like to discuss this further or go ahead with some diagnostic tests?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "21989771": {
+        "gt": "Myocardial infarction",
+        "pred": "thank you for sharing that information. based on what you've told me so far, some possible differential diagnoses include:\n\n1. angina pectoris\n2. gastroesophageal reflux disease (gerd)\n3. musculoskeletal chest pain\n4. anxiety or panic attacks\n5. pericarditis\n\nwe'll need to do some further evaluation to determine the exact cause of your symptoms. is there anything else you'd like to add?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "22030604": {
+        "gt": "Myocardial infarction",
+        "pred": "thank you for sharing that information. based on what you've told me so far, some potential differential diagnoses include:\n\n1. acute coronary syndrome (heart attack)\n2. angina pectoris\n3. gastroesophageal reflux disease (gerd)\n4. pulmonary embolism\n5. panic attack\n\ngiven the symptoms you described, it's important we proceed with caution and further evaluation. is there anything else you'd like to add or any concerns you have?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "22248817": {
+        "gt": "Intestinal obstruction",
+        "pred": "thank you for sharing that information. based on what you've told me so far, some potential differential diagnoses include:\n\n[irritable bowel syndrome (ibs)], [gastroenteritis], [ovarian cyst], [intestinal obstruction], [appendicitis]\n\nwe'll need to consider these possibilities further and may need additional tests or consultations to narrow it down. is there anything else you'd like to add or ask?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "22268900": {
+        "gt": "Myocardial infarction",
+        "pred": "thank you for sharing that. based on the information you've provided, here are some possible causes for your symptoms:\n\n1. acute coronary syndrome (heart attack or unstable angina)\n2. pulmonary embolism\n3. pneumonia or other lung infection\n4. gastroesophageal reflux disease (gerd)\n5. anxiety or panic disorder\n\nwe'll need to do some tests to figure out what's causing your symptoms. is there anything else you'd like to add before we proceed?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "22308320": {
+        "gt": "Intestinal obstruction",
+        "pred": "based on your symptoms, here are the top five differential diagnoses:\n\n1. **irritable bowel syndrome (ibs)** - given the abdominal pain, bloating, and constipation.\n2. **gastroenteritis** - considering the nausea, bloating, and constipation.\n3. **peptic ulcer disease** - given the worsening pain after eating.\n4. **appendicitis** - although less likely given the lower abdominal pain, it’s important to rule out.\n5. **gallbladder issues** - such as cholecystitis or gallstones, especially if the pain radiates to the back or right shoulder.\n\nwe'll proceed with the tests to confirm the exact cause.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "22480977": {
+        "gt": "Pneumonia",
+        "pred": "thank you for sharing that information. based on what you've told me so far, here are some possible diagnoses to consider:\n\n1. chronic respiratory infection\n2. rheumatologic condition\n3. systemic inflammatory response\n4. allergic reaction or hypersensitivity\n5. pulmonary embolism",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "22520181": {
+        "gt": "Myocardial infarction",
+        "pred": "thank you for sharing that information. based on what you've told me so far, some potential differential diagnoses include:\n\nangina pectoris, myocardial infarction, pulmonary embolism, anxiety or panic attack, and gastroesophageal reflux disease (gerd).",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "22576941": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "gastrointestinal issues (such as gastritis or a hernia), urinary tract infection, kidney stone, left-sided abdominal condition (like diverticulitis), musculoskeletal pain",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "22590895": {
+        "gt": "Pneumonia",
+        "pred": "thank you for sharing that information. based on what you've described, here are some possible differential diagnoses:\n\n1. gastroesophageal reflux disease (gerd)\n2. asthma or chronic obstructive pulmonary disease (copd)\n3. anxiety or panic disorder\n4. bronchitis\n5. hypertension-related complications\n\ngiven your symptoms and history, it would be important to monitor your breathing, blood pressure, and overall well-being. we may need to run some tests to rule out more serious conditions. please let me know if you have any questions or concerns.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "22626716": {
+        "gt": "Myocardial infarction",
+        "pred": "based on the information you've provided, here are the top five differential diagnoses:\n\n1. **angina** - given the chest pain triggered by exertion and relieved by rest.\n2. **gastroesophageal reflux disease (gerd)** - considering the chest pain and dizziness when walking upstairs.\n3. **musculoskeletal pain** - possible due to the physical activity of shoveling snow.\n4. **panic attack** - given the chest pain and dizziness, though less likely without other psychological symptoms.\n5. **costochondritis** - inflammation of the cartilage connecting the ribs to the sternum, which can cause chest pain.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "22648247": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for providing that information. based on what you've shared, here are some potential causes for your symptoms:\n\n1. **stroke** - given your recent episode and previous stroke history.\n2. **heart issues** - considering your chest tightness and leg swelling, which could indicate heart failure.\n3. **kidney problems** - although you mentioned your kidneys are okay, we should still monitor for any changes.\n4. **medication side effects** - some of your medications can cause fluid retention and swelling.\n5. **vascular issues** - such as deep vein thrombosis (dvt), which can cause leg swelling.\n\ngiven your age and the symptoms you're experiencing, it's important to evaluate these possibilities. we'll need to do some tests to get a clearer picture. would you be willing to undergo some blood tests and imaging studies to help us diagnose what's happening?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "22678086": {
+        "gt": "Pneumonia",
+        "pred": "thank you for sharing that with me. based on what you've told me so far, some possible differential diagnoses include:\n\n1. acute exacerbation of chronic obstructive pulmonary disease (copd)\n2. acute bronchitis\n3. pneumonia\n4. angina or myocardial infarction (heart attack)\n5. stress or anxiety related to recent events\n\ngiven your history and current symptoms, we need to rule out more serious conditions. we may need to run some tests, but for now, let's focus on managing your symptoms. do you have any concerns about these possibilities?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "22743267": {
+        "gt": "Pneumonia",
+        "pred": "thank you for sharing that information. based on what you've told me so far, here are some possible diagnoses to consider:\n\n1. heart-related issues (e.g., angina, heart failure)\n2. pulmonary issues (e.g., pneumonia, bronchitis)\n3. post-transplant complications\n4. gastroesophageal reflux disease (gerd)\n5. anxiety or stress-related symptoms",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "22753707": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "i understand how stressful this must be for you. stress can certainly affect how you feel. based on the information you've provided so far, here are some possible causes for your symptoms:\n\n1. gastroesophageal reflux disease (gerd)\n2. muscle strain or costochondritis\n3. panic attack or anxiety\n4. medication side effects\n5. gastrointestinal infection\n\nwe will need to explore these possibilities further. is there anything else you'd like to share that might help us understand your situation better?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "22770041": {
+        "gt": "Intestinal obstruction",
+        "pred": "based on the information you've provided, some possible differential diagnoses include:\n\n1. gastroesophageal reflux disease (gerd)\n2. peptic ulcer disease\n3. irritable bowel syndrome (ibs)\n4. mechanical obstruction of the intestine\n5. diverticulitis\n\nwe'll need to do some tests to determine the exact cause. is there anything else you'd like to add or ask about?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "22770178": {
+        "gt": "Pneumonia",
+        "pred": "based on your symptoms, here are the top five differential diagnoses:\n\n1. **myocarditis** - inflammation of the heart muscle, which can cause chest tightness and arm weakness.\n2. **costochondritis** - inflammation of the cartilage connecting your ribs to your breastbone, leading to chest pain and tightness.\n3. **viral upper respiratory infection** - a viral infection affecting your chest and arms, which can cause tightness and weakness.\n4. **pulmonary embolism** - a blockage in a lung artery, which can cause sudden onset of chest tightness and shortness of breath.\n5. **musculoskeletal strain** - pain and weakness due to overuse or injury of muscles and tendons in the chest and arm areas.\n\nwe will get the test results back shortly, and we can review them together to determine the most likely cause of your symptoms.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "23070676": {
+        "gt": "Pneumonia",
+        "pred": "based on the information you've provided, here are some possible causes for your symptoms:\n\n1. pulmonary embolism\n2. heart-related issues (such as angina or arrhythmia)\n3. dehydration\n4. medication side effects\n5. electrolyte imbalance\n\ngiven your history of copd, emphysema, and high blood pressure, it's important to consider these possibilities. we'll need to do some further evaluation to determine the exact cause. is there anything else you'd like to add before we proceed?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "23138723": {
+        "gt": "Myocardial infarction",
+        "pred": "thank you for sharing that. based on the information you've provided, here are some possible causes for your chest pain:\n\n1. angina (likely related to your heart disease)\n2. stable angina\n3. unstable angina\n4. musculoskeletal pain\n5. gastroesophageal reflux disease (gerd)\n\ngiven the nature and pattern of your symptoms, it's important to seek further evaluation by a healthcare provider. we'll need to consider these possibilities and possibly run some tests to determine the exact cause. please let me know if you have any questions or concerns.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "23299601": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "thank you for sharing that. based on your symptoms, medical history, and the information you've provided so far, some possible differential diagnoses include:\n\n1. stable angina\n2. unstable angina\n3. myocardial infarction (heart attack)\n4. pulmonary embolism\n5. gastroesophageal reflux disease (gerd) with associated symptoms",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "23330315": {
+        "gt": "Intestinal obstruction",
+        "pred": "certainly. based on the information you've provided, some potential causes for your symptoms include:\n\n1. gastroenteritis (infection in the stomach or intestines)\n2. adhesions or complications from your previous surgeries\n3. diverticulitis\n4. ulcerative colitis or crohn's disease\n5. appendicitis (though less likely given your symptoms)\n\nwe will need to run some tests to determine the exact cause. in the meantime, try to stay hydrated and avoid solid foods if you're still vomiting.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "23330607": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "based on the information you've provided, here are some possible causes for your symptoms:\n\n1. pneumonia\n2. pleurisy\n3. pulmonary embolism\n4. costochondritis\n5. myocardial infarction (heart attack)\n\ngiven the severity and location of your pain, along with the fever and shortness of breath, it's important to rule out more serious conditions. we'll need to consider these possibilities carefully. is there anything else you think might be relevant that i haven't asked about?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "23382950": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "based on the information you've provided, here are some possible causes for your symptoms:\n\n1. orthostatic hypotension (low blood pressure upon standing)\n2. medication side effects (especially from your heart and blood pressure medications)\n3. thyroid dysfunction\n4. dehydration\n5. vestibular disorders\n\ngiven your age and the onset of symptoms, it would be important to consider orthostatic hypotension and medication side effects. we may also want to check your blood pressure both while sitting and standing, and review your current medications to see if any adjustments are needed. would you like to schedule a follow-up appointment for these evaluations?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "23534886": {
+        "gt": "Pneumonia",
+        "pred": "thank you for sharing that. based on the information you've provided so far, the top differential diagnoses include:\n\n1. pneumonia\n2. acute bronchitis\n3. angina or myocardial infarction (heart attack)\n4. gastroesophageal reflux disease (gerd)\n5. anxiety or panic disorder",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "23535669": {
+        "gt": "Myocardial infarction",
+        "pred": "understood. since the pain is localized and not associated with other concerning symptoms, costochondritis and muscle strain remain plausible. we may want to rule out any cardiac involvement with a simple heart-related assessment.\n\nbased on your history and symptoms, the differential diagnoses include:\n\n1. costochondritis\n2. muscular strain\n3. gastroesophageal reflux disease (gerd)\n4. anxiety or stress\n5. panic attack\n\nwe will need to monitor these possibilities closely. do you have any concerns or further questions?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "23536730": {
+        "gt": "Myocardial infarction",
+        "pred": "thank you for sharing that. based on the information you've provided, here are some possible causes for your symptoms:\n\n1. angina pectoris\n2. gastroesophageal reflux disease (gerd)\n3. musculoskeletal chest pain\n4. anxiety or panic attack\n5. costochondritis\n\nwe will need to rule out more serious conditions, so please let me know if you develop any new symptoms or if your current symptoms change. we may need to do some further evaluations. is there anything else you'd like to discuss today?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "23604831": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for sharing that information. based on what you've told me so far, some potential differential diagnoses include:\n\n1. vasovagal syncope\n2. transient ischemic attack (tia)\n3. peripheral neuropathy\n4. costochondritis\n5. anxiety or stress-induced symptoms",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "23606760": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "kidney stones, urinary tract infection, pancreatitis, gastrointestinal issues, musculoskeletal strain",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "23759758": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "i understand how stressful this must be for you. it's good to address your concerns promptly. based on what you've told me so far, some possible differential diagnoses include a urinary tract infection, kidney stone, or possibly pyelonephritis. we can proceed with some tests to clarify the cause. would you like to go ahead with a urinalysis and some blood tests?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "24050483": {
+        "gt": "Intestinal obstruction",
+        "pred": "based on the information you've provided, here are some possible causes for your symptoms:\n\n1. gastroenteritis (stomach flu)\n2. irritable bowel syndrome (ibs)\n3. appendicitis\n4. urinary tract infection (uti)\n5. diverticulitis\n\ngiven the intensity and location of your pain, it's important to seek medical evaluation soon. please let me know if you need any assistance or have further questions.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "24054450": {
+        "gt": "Cerebral infarction",
+        "pred": "transient ischemic attack (tia), stroke, neurological condition, anxiety, medication side effect",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "24081886": {
+        "gt": "Intestinal obstruction",
+        "pred": "gastroenteritis, adhesive small bowel obstruction, postoperative complications, ulcerative colitis, diverticulitis",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "24141065": {
+        "gt": "Pneumonia",
+        "pred": "thank you for sharing that. based on the information you've provided, here are some possible differential diagnoses:\n\n1. viral upper respiratory infection\n2. flu (influenza)\n3. lyme disease\n4. rheumatoid arthritis flare-up\n5. fatigue syndrome",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "24148520": {
+        "gt": "Myocardial infarction",
+        "pred": "got it. thank you for the detailed information. based on what you've described, some possible causes for your symptoms include:\n\n1. acute coronary syndrome (heart attack)\n2. angina\n3. panic attack\n4. gastroesophageal reflux disease (gerd)\n5. musculoskeletal pain\n\ngiven the severity and location of your symptoms, it's important to be evaluated urgently. please stay calm and try to relax as much as possible while we get you seen right away.",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "24159538": {
+        "gt": "Pneumonia",
+        "pred": "thank you for sharing that information. based on what you've told me so far, some possible causes for your breathing difficulties could include:\n\n1. heart failure\n2. pulmonary embolism\n3. chronic obstructive pulmonary disease (copd)\n4. asthma exacerbation\n5. bronchitis\n\nwe'll need to explore these further. is there anything else you'd like to add before we move on?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "24170109": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for sharing that. based on the information you've provided, here are some possible causes for your symptoms:\n\n1. **transient ischemic attack (tia)**\n2. **migraine**\n3. **peripheral neuropathy**\n4. **stroke**\n5. **cardiovascular issues**",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "24225680": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "thank you for sharing that information. based on what you've told me so far, some potential differential diagnoses include:\n\n1. urinary tract infection (uti)\n2. pyelonephritis (kidney infection)\n3. pelvic inflammatory disease (pid)\n4. costovertebral angle pain\n5. musculoskeletal back pain with a urinary system component",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "24346912": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "thank you for sharing that information. based on what you've described, some possible differential diagnoses include:\n\n1. urinary tract infection (uti)\n2. bladder infection\n3. cystitis\n4. interstitial cystitis\n5. kidney stones\n\nwe will need to do some tests to confirm the exact cause. is there anything else you'd like to discuss or any concerns you have?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "24350216": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for sharing that information. based on what you've told me so far, here are some possible causes for your symptoms:\n\n1. **medication side effects** - the tingling could be related to the nyquil you took.\n2. **diabetic neuropathy** - given your history of diabetes, this could be contributing to the numbness.\n3. **peripheral neuropathy** - this could be due to underlying conditions like diabetes or medication side effects.\n4. **carpal tunnel syndrome** - the location and nature of your symptoms might suggest this condition.\n5. **vasculitis** - inflammation of blood vessels could cause numbness and tingling.\n\nwe will need to do some tests to determine the exact cause. please let me know if you have any questions or concerns.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "24371650": {
+        "gt": "Myocardial infarction",
+        "pred": "i understand it can feel overwhelming. let's summarize what we have so far and see if we can figure out the next steps together. here’s what we know:\n\n- **symptoms:** chest and left arm pain, mainly after shoveling.\n- **duration:** pain lasts about an hour and has occurred twice today.\n- **characteristics:** squeezing, tightness, relieved by taking deep breaths.\n- **alleviating/aggravating factors:** aggravated by shoveling, relieved by rest.\n- **radiation/relieving factors:** no radiation to other areas, relieved by deep breathing.\n- **timing:** most common after shoveling, no specific times noted.\n- **severity:** considered moderate, but concerning due to onset.\n- **medical history:** take lipitor for cholesterol.\n- **allergies:** no known allergies.\n- **medications:** lipitor.\n- **social history:** non-smoker, social alcohol use, no other drugs.\n- **family history:** father had heart problems.\n- **work status:** retired.\n- **exercise:** walks and light exercise regularly.\n\nbased on this information, the top 5 differential diagnoses are:\n\n1. **angina pectoris**\n2. **myocardial infarction (heart attack)**\n3. **esophageal spasm**\n4. **pericarditis**\n5. **gastroesophageal reflux disease (gerd)**\n\nwe'll need to run some tests to determine the exact cause. would you like to discuss any concerns or further tests?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "24373781": {
+        "gt": "Intestinal obstruction",
+        "pred": "based on the information you've provided, some potential differential diagnoses include:\n\n1. acute appendicitis\n2. gastroenteritis\n3. kidney stones\n4. adhesive small bowel obstruction\n5. ovarian cyst torsion\n\ngiven the severity of your symptoms and the location of the pain, it would be important to seek medical evaluation promptly.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "24505035": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "thank you for providing that information. based on what you've shared, here are some potential differential diagnoses:\n\n1. muscle strain or sprain\n2. urinary tract infection (uti)\n3. fibromyalgia\n4. neurological condition (such as cervical radiculopathy)\n5. anxiety exacerbating physical symptoms",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "24506427": {
+        "gt": "Pneumonia",
+        "pred": "thank you for sharing that information. based on what you've told me so far, some potential differential diagnoses include:\n\n1. pulmonary infection (pneumonia, bronchitis)\n2. heart failure\n3. lung cancer\n4. chronic obstructive pulmonary disease (copd)\n5. gastroesophageal reflux disease (gerd) with aspiration\n\nwe will need to consider these possibilities further with additional tests and a physical examination. does this help clarify things for you?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "24572136": {
+        "gt": "Intestinal obstruction",
+        "pred": "thank you for sharing that. based on the information you've provided, here are some possible causes for your abdominal pain:\n\n1. gastroesophageal reflux disease (gerd)\n2. peptic ulcer disease\n3. irritable bowel syndrome (ibs)\n4. gastritis\n5. constipation or intestinal obstruction",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "24696457": {
+        "gt": "Pneumonia",
+        "pred": "thank you for sharing that information. based on what you've described, here are some possible causes for your symptoms:\n\n1. acute bronchitis\n2. pneumonia\n3. heart failure\n4. gastroesophageal reflux disease (gerd)\n5. pulmonary embolism\n\ngiven your age and symptoms, we will need to consider these possibilities further. do you have any concerns about these conditions?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "24707040": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "thank you for providing that information. based on what you've shared so far, some possible differential diagnoses include:\n\n1. gastrointestinal infection or inflammation\n2. urinary tract infection (uti)\n3. pelvic inflammatory disease (pid)\n4. gynecological issues, such as ovarian cysts or endometriosis\n5. musculoskeletal pain or strain\n\ngiven the symptoms and history, we'll need to explore these possibilities further. is there anything else you'd like to add before we discuss this more?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "24719692": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "thank you for sharing that. based on the information you've provided so far, some possible differential diagnoses include:\n\n- hypothyroidism\n- vasomotor response (e.g., raynaud's phenomenon)\n- medication side effect (like amlodipine)\n- early signs of a viral infection\n- psychological stress or anxiety\n\nwould you like to discuss any of these further or do you have any other concerns?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "24852829": {
+        "gt": "Intestinal obstruction",
+        "pred": "thank you for sharing that information. based on what you've described, some possible differential diagnoses include:\n\n- gastroesophageal reflux disease (gerd)\n- peptic ulcer disease\n- acute pancreatitis\n- irritable bowel syndrome (ibs)\n- adhesions or obstruction in the intestines\n\ngiven the severity and duration of your symptoms, it's important to see a healthcare provider for a thorough evaluation. would you like to schedule an appointment soon?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "24870970": {
+        "gt": "Intestinal obstruction",
+        "pred": "thank you for sharing that. based on the information you've provided so far, the top differential diagnoses could include:\n\n[ileus, gastroenteritis, adhesions, bowel obstruction, constipation]",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "24919058": {
+        "gt": "Intestinal obstruction",
+        "pred": "based on what you've told me, some possible causes for your symptoms could include gastroesophageal reflux disease (gerd), peptic ulcer, or possibly medication side effects from your blood pressure or diabetes medications. we'll need to explore these further.\n\ngiven the information you've provided, the top differential diagnoses are:\n1. gastroesophageal reflux disease (gerd)\n2. peptic ulcer\n3. medication side effects\n4. acute appendicitis\n5. constipation with potential bowel obstruction",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "25062733": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "thank you for sharing that information. based on what you've described, some possible differential diagnoses include:\n\n1. acute pyelonephritis\n2. kidney stone\n3. urinary tract infection\n4. renal cell carcinoma\n5. lupus nephritis\n\ngiven your history of a previous uti and the current symptoms, acute pyelonephritis and a kidney stone are more likely. however, we'll need further evaluation to confirm the exact cause. would you like to schedule an appointment for some tests?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "25081873": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "based on the information you've provided, the top five differential diagnoses could include:\n\n1. **gastroenteritis** - inflammation of the stomach and intestines, often caused by a viral or bacterial infection.\n2. **urinary tract infection (uti)** - an infection of the urinary system, which can cause painful urination and lower abdominal pain.\n3. **appendicitis** - inflammation of the appendix, which can cause severe, localized pain in the lower right abdomen.\n4. **kidney stones** - painful stones in the urinary tract that can cause sharp pain, especially when passing urine.\n5. **pelvic inflammatory disease (pid)** - an infection of the female reproductive organs, which can cause lower abdominal pain and other symptoms.\n\nwe'll proceed with the necessary tests to determine the exact cause of your symptoms.",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "25146485": {
+        "gt": "Intestinal obstruction",
+        "pred": "thank you for sharing that. based on the information you've provided, here are some possible causes for your symptoms:\n\n1. gastrointestinal issues related to the contrast agent\n2. appendicitis\n3. kidney stones\n4. musculoskeletal pain\n5. gastroenteritis\n\nwe'll need to do some tests to narrow down the possibilities. would you like to discuss these further or do you have any questions?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "25166622": {
+        "gt": "Intestinal obstruction",
+        "pred": "based on the information you've provided, the top five differential diagnoses for your abdominal pain could include:\n\n1. **gastritis** - inflammation of the stomach lining, often caused by irritation from acid or certain medications.\n2. **peptic ulcer** - a sore in the lining of the stomach or the first part of the small intestine, often causing sharp abdominal pain.\n3. **musculoskeletal pain** - pain arising from muscles, tendons, or other soft tissues in the abdomen.\n4. **gastroesophageal reflux disease (gerd)** - acid reflux that can cause chest and upper abdominal discomfort.\n5. **intestinal spasm** - periodic cramping in the intestines that can cause abdominal pain.\n\nif your symptoms persist or worsen, please contact us for further evaluation.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "25227196": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for sharing that information. based on what you've described, some possible differential diagnoses include:\n\nischemic stroke (due to a blood clot), transient ischemic attack (tia), hypertensive emergency, peripheral neuropathy, or muscle weakness due to medications. \n\nwould you like to discuss any of these further or do you have any other concerns?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "25256401": {
+        "gt": "Intestinal obstruction",
+        "pred": "based on what you've told me so far, here are some potential causes for your symptoms:\n1. gastroenteritis\n2. peptic ulcer\n3. acute pancreatitis\n4. heart-related issues (given your history)\n5. gallbladder problems\n\ngiven your history and current symptoms, it would be important to monitor these possibilities. we'll need to consider further evaluation and treatment options. is there anything else you'd like to add before we proceed?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "25288862": {
+        "gt": "Pneumonia",
+        "pred": "understood. thank you for that information. based on what you've told me so far, here are some potential causes for your symptoms:\n\n1. radiation-induced pneumonitis\n2. pneumonia\n3. pleurisy\n4. pulmonary embolism\n5. cardiac issues related to your chest pain\n\nwe'll need to discuss this further and possibly run some tests to determine the exact cause. is there anything else you'd like to add or ask about?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "25395322": {
+        "gt": "Pneumonia",
+        "pred": "based on the information you've provided, some potential differential diagnoses include:\n\n1. acute bronchitis\n2. pneumonia\n3. chronic obstructive pulmonary disease (copd) exacerbation\n4. heart failure\n5. pulmonary embolism\n\ngiven your age and symptoms, it would be important to rule out more serious conditions. we will need to consider these possibilities further. is there anything else you think might be relevant to your current situation?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "25408665": {
+        "gt": "Intestinal obstruction",
+        "pred": "gastroenteritis, peptic ulcer disease, adhesions, acute appendicitis, mesenteric ischemia",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "25488266": {
+        "gt": "Intestinal obstruction",
+        "pred": "gastroenteritis, peptic ulcer disease, appendicitis, irritable bowel syndrome, gallbladder issues",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "25541462": {
+        "gt": "Myocardial infarction",
+        "pred": "thank you for sharing that. based on the information you've provided, some possible differential diagnoses include:\n\n1. angina pectoris\n2. stable angina\n3. unstable angina\n4. pulmonary embolism\n5. anxiety or panic attack",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "25558220": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "thank you for sharing that. based on the information you've provided, here are some possible causes for your symptoms:\n\n1. medication side effects\n2. migraine\n3. hypothyroidism flare-up\n4. dehydration\n5. transient ischemic attack (tia) or mini-stroke\n\ngiven the severity of your symptoms and the potential for serious conditions, it's important to seek further evaluation by a healthcare provider. please let me know if you need any assistance.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "25663231": {
+        "gt": "Myocardial infarction",
+        "pred": "i understand your anxiety. it's completely normal to feel scared when facing health concerns. based on what you've shared so far, here are some possible causes for your symptoms:\n\n1. angina pectoris (chest pain due to reduced blood flow to the heart)\n2. gastroesophageal reflux disease (gerd)\n3. musculoskeletal pain\n4. anxiety or panic attacks\n5. pericarditis (inflammation of the sac around the heart)\n\nwe'll need to do some tests to figure out the exact cause. is there anything else you'd like to add before we proceed?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "25774826": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "based on the information you've provided, here are the top five differential diagnoses:\n\n1. gastroesophageal reflux disease (gerd)\n2. urinary tract infection (uti)\n3. musculoskeletal back pain\n4. postherpetic neuralgia flare-up\n5. stress-induced gastrointestinal symptoms\n\nwe'll need to consider these possibilities further. would you like to schedule a follow-up appointment to discuss this more, or do you have any other concerns?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "25776405": {
+        "gt": "Myocardial infarction",
+        "pred": "based on the information you've provided, some potential differential diagnoses include:\n\n1. stable angina\n2. unstable angina\n3. acute coronary syndrome (including myocardial infarction)\n4. gastroesophageal reflux disease (gerd)\n5. costochondritis\n\ngiven the nature of your symptoms and the fact that you have underlying cardiovascular risk factors, it's important we proceed carefully. we'll need to do some further assessments to determine the exact cause of your chest pain. is there anything else you'd like to add before we continue?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "25826269": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for sharing that information. based on what you've told me so far, some possible differential diagnoses include:\n\n1. tension-type headache\n2. cluster headache\n3. sinusitis\n4. migraine\n5. temporomandibular joint disorder (tmj)",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "25865129": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for sharing that. based on the information you've provided, here are some possible causes to consider:\n\n1. facial nerve palsy (bell's palsy)\n2. migraine with neurological symptoms\n3. transient ischemic attack (tia)\n4. trigeminal neuralgia\n5. temporal arteritis\n\nwe will need to monitor your symptoms closely and possibly run some tests to determine the exact cause. please let me know if you have any questions or concerns.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "25891355": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "based on the information you've provided, here are some possible differential diagnoses to consider:\n\n1. peripheral neuropathy\n2. muscle weakness due to medication side effects\n3. urinary tract infection (uti)\n4. neurological disorder\n5. electrolyte imbalance",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "25917517": {
+        "gt": "Myocardial infarction",
+        "pred": "thank you for sharing that information. based on what you've told me so far, some possible causes for your symptoms could include:\n\n1. benign positional vertigo\n2. orthostatic hypotension\n3. medication side effects (cozaar)\n4. anxiety or stress\n5. peripheral neuropathy\n\nwe may need to explore these possibilities further. is there anything else you'd like to add or discuss?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "25928870": {
+        "gt": "Myocardial infarction",
+        "pred": "thank you for providing that information. based on what you've told me so far, some of the differential diagnoses to consider include acute coronary syndrome, pulmonary embolism, heart failure, and possibly kidney issues contributing to fluid retention. let's proceed with the necessary tests to determine the cause of your symptoms.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "26039330": {
+        "gt": "Pneumonia",
+        "pred": "acute bronchitis, pneumonia, asthma exacerbation, heart failure, allergic reaction",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "26090747": {
+        "gt": "Myocardial infarction",
+        "pred": "thank you for sharing that. based on your symptoms, history, and medication use, here are some possible diagnoses to consider:\n\n1. angina pectoris\n2. unstable angina\n3. myocardial infarction (heart attack)\n4. gastroesophageal reflux disease (gerd)\n5. anxiety or panic disorder\n\nwe'll need to discuss this further and possibly run some tests to determine the exact cause. is there anything else you'd like to add or any concerns you have?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "26100175": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "that's important information. based on what you've told me so far, some possible differential diagnoses include:\n\n1. urinary tract infection (uti)\n2. kidney stones\n3. bladder infection\n4. side effects from medication\n5. post-transplant complications",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "26135366": {
+        "gt": "Cerebral infarction",
+        "pred": "感谢您的详细描述。根据您提供的信息，我将考虑以下几种可能的诊断：\n\n1. **低血糖**：特别是如果您有糖尿病史或者最近饮食不规律。\n2. **心脏问题**：如心律失常，可能导致晕厥和全身摇晃。\n3. **神经系统疾病**：如短暂性脑缺血发作（tia）或癫痫发作。\n4. **电解质紊乱**：如低钾血症或低镁血症，可能导致肌肉无力和摇晃。\n5. **焦虑或恐慌发作**：特别是在早晨或感到压力时。\n\n请继续与医疗团队合作，进行进一步的检查以明确诊断。如果有任何紧急症状，请立即通知医护人员。希望您早日康复。",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "26161186": {
+        "gt": "Myocardial infarction",
+        "pred": "thank you for sharing that information. based on what you've described, some possible differential diagnoses include:\n\n1. angina pectoris related to your known cardiovascular risk factors.\n2. musculoskeletal pain, possibly due to reduced physical activity.\n3. gastroesophageal reflux disease (gerd) causing chest discomfort.\n4. anxiety or stress-related symptoms.\n5. pulmonary issues, such as pleurisy or a pulmonary embolism.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "26308861": {
+        "gt": "Myocardial infarction",
+        "pred": "stress can indeed contribute to chest pain, and significant life changes like retirement can increase stress levels. stress can exacerbate existing conditions and trigger physical symptoms.\n\ngiven the information you've provided, here are some potential differential diagnoses to consider:\n\n1. angina pectoris (heart-related)\n2. musculoskeletal pain (related to muscles or bones)\n3. gastroesophageal reflux disease (gerd)\n4. panic attack or anxiety\n5. costochondritis (inflammation of the cartilage connecting the ribs to the breastbone)\n\nwe'll need to conduct some evaluations to determine the exact cause of your symptoms. in the meantime, try to stay calm and breathe slowly. if you experience any worsening symptoms, please let me know immediately.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "26398825": {
+        "gt": "Myocardial infarction",
+        "pred": "thank you for sharing that information. based on what you've told me so far, some potential differential diagnoses include:\n\n1. coronary artery disease\n2. angina pectoris\n3. gastroesophageal reflux disease (gerd)\n4. anxiety or panic disorder\n5. pulmonary embolism\n\nwe'll need to discuss these further and possibly run some tests to determine the exact cause of your symptoms. would you like to talk more about any of these possibilities?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "26410590": {
+        "gt": "Pneumonia",
+        "pred": "thank you for providing that information. based on what you've shared so far, some possible differential diagnoses include:\n\n1. viral infection (e.g., influenza, respiratory syncytial virus)\n2. gastroesophageal reflux disease (gerd)\n3. musculoskeletal issues (e.g., strain or inflammation)\n4. anxiety or panic disorder\n5. cardiac issues (e.g., angina, pericarditis)\n\ngiven your symptoms and history, we'll need to conduct a thorough evaluation to determine the exact cause. is there anything else you'd like to add before we proceed?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "26498660": {
+        "gt": "Myocardial infarction",
+        "pred": "based on the information you've provided, here are the top five differential diagnoses for your symptoms:\n\n1. **angina pectoris** (chest pain due to reduced blood flow to the heart)\n2. **costochondritis** (inflammation of the cartilage connecting the ribs to the sternum)\n3. **muscle strain** (injury to the muscles or tendons in the chest area)\n4. **gastroesophageal reflux disease (gerd)** (pain from acid reflux into the esophagus)\n5. **anxiety or panic attacks** (stress-related conditions causing chest pain)\n\nwe will perform a thorough evaluation to determine the exact cause of your symptoms.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "26549105": {
+        "gt": "Intestinal obstruction",
+        "pred": "based on the information you've provided, here are the top five differential diagnoses:\n\n1. acute appendicitis\n2. gastroenteritis\n3. adhesive ileus\n4. postoperative complications from your previous surgeries\n5. right-sided colitis or diverticulitis",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "26611786": {
+        "gt": "Intestinal obstruction",
+        "pred": "thank you for sharing that information. based on what you've told me so far, some potential differential diagnoses include:\n\n1. acute appendicitis\n2. diverticulitis flare-up\n3. gastroenteritis\n4. peptic ulcer disease\n5. right-sided abdominal pain of unknown origin\n\nwe'll need to conduct some tests and possibly perform a physical examination to determine the exact cause. is there anything else you'd like to add or any concerns you have?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "26658062": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for sharing that. based on the information you've provided, some possible differential diagnoses include:\n\n- transient ischemic attack (tia)\n- peripheral neuropathy\n- multiple myeloma-related symptoms\n- hypothyroidism-related symptoms\n- vasculitis\n- stroke\n\nwe'll need to do some more tests to determine the exact cause. is there anything else you'd like to add or ask about?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "26689256": {
+        "gt": "Intestinal obstruction",
+        "pred": "thank you for sharing that information. based on what you've told me so far, here are some possible causes for your symptoms: \n\n1. gastroenteritis (stomach flu)\n2. irritable bowel syndrome (ibs)\n3. peptic ulcer disease\n4. food poisoning\n5. stress or anxiety affecting your digestive system\n\nwe'll need to explore these further and may consider running some tests if necessary. would you like to discuss any of these options more?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "26920190": {
+        "gt": "Pneumonia",
+        "pred": "thank you for sharing that. based on the information you've provided so far, here are some possible reasons for your fatigue:\n\n1. post-surgical recovery\n2. medication side effects\n3. anemia\n4. heart-related issues\n5. respiratory infection",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "26949917": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "based on the information you've provided, some possible differential diagnoses include:\n\n1. kidney stone\n2. urinary tract infection\n3. renal cell carcinoma\n4. pyelonephritis\n5. interstitial nephritis",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "27038358": {
+        "gt": "Intestinal obstruction",
+        "pred": "thank you for sharing that. based on the information you've provided, here are some possible causes for your symptoms:\n\n1. gastroesophageal reflux disease (gerd)\n2. peptic ulcer disease\n3. esophagitis\n4. cardiac issues related to your history of heart disease\n5. musculoskeletal pain due to strain or inflammation",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "27125508": {
+        "gt": "Pneumonia",
+        "pred": "thank you for sharing that information. based on what you've told me so far, some potential differential diagnoses include:\n\n1. pneumonia\n2. acute bronchitis\n3. heart failure exacerbation\n4. asthma exacerbation\n5. pulmonary embolism\n\ngiven your symptoms and medical history, we'll need to do some tests to determine the exact cause. is there anything else you'd like to add before we proceed?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "27232707": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "based on the information you've provided, here are the top five differential diagnoses:\n\n1. urinary tract infection (uti)\n2. interstitial cystitis\n3. medication side effects (e.g., from truvada or prograf)\n4. chronic prostatitis (in men, but could apply to women as well)\n5. genitourinary syndrome of menopause (in women)",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "27283178": {
+        "gt": "Intestinal obstruction",
+        "pred": "great, thank you for that information. based on what you've told me so far, here are some possible causes for your symptoms:\n\n1. gastroenteritis (stomach flu)\n2. irritable bowel syndrome (ibs)\n3. lactose intolerance\n4. medication side effects (like from the aspirin or insulin)\n5. diarrheal illness caused by a virus or bacteria\n\nwe'll need to consider these possibilities further. is there anything else you'd like to add or ask?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "27306920": {
+        "gt": "Intestinal obstruction",
+        "pred": "gastrointestinal infection, inflammatory bowel disease, diverticulitis, medication side effect, peptic ulcer disease",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "27315501": {
+        "gt": "Pneumonia",
+        "pred": "thank you for providing that information. based on what you've shared so far, some possible differential diagnoses include:\n\n1. chronic obstructive pulmonary disease (copd)\n2. heart failure\n3. anemia\n4. thyroid dysfunction\n5. pulmonary embolism\n\nwe'll need to explore these further to determine the exact cause of your symptoms. would you like to discuss any of these possibilities more, or do you have any other concerns?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "27319362": {
+        "gt": "Pneumonia",
+        "pred": "thank you for sharing that information. based on what you've told me so far, some potential differential diagnoses include:\n\n1. viral upper respiratory infection\n2. post-viral fatigue syndrome\n3. hypothyroidism\n4. pulmonary embolism\n5. chronic obstructive pulmonary disease (copd) exacerbation\n\nwould you like to discuss any of these more, or do you have any other concerns?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "27334177": {
+        "gt": "Intestinal obstruction",
+        "pred": "based on the information you've provided, the top five differential diagnoses for your symptoms include:\n\n1. **gastroesophageal reflux disease (gerd)** - given the worsening of pain after eating and the sensation of gas pain.\n2. **irritable bowel syndrome (ibs)** - considering the combination of abdominal pain, bloating, nausea, vomiting, and diarrhea.\n3. **gastrointestinal infection** - due to the recent onset of symptoms and the presence of diarrhea and vomiting.\n4. **medication-induced gastrointestinal symptoms** - possible side effects from your current medications, such as omeprazole, sertraline, or others.\n5. **peptic ulcer disease** - given the pain localized in the upper abdomen and the association with meals.\n\nwe will proceed with the tests to determine the exact cause.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "27345959": {
+        "gt": "Intestinal obstruction",
+        "pred": "abdominal infection, peptic ulcer, gastroesophageal reflux disease (gerd), diverticulitis, or cancer",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "27420146": {
+        "gt": "Myocardial infarction",
+        "pred": "based on the information you've provided, here are some possible differential diagnoses to consider:\n\n1. chemotherapy-induced hypotension\n2. post-chemotherapy infection\n3. hypoglycemia\n4. myocardial infarction (heart attack)\n5. pulmonary embolism\n\ngiven your symptoms and recent chemotherapy, it's important to monitor your condition closely. we'll need to rule out some of these possibilities through further evaluation. is there anything else you'd like to add before we proceed?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "27510309": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "based on the information you've provided, some potential differential diagnoses include:\n\n1. urinary tract infection (uti)\n2. kidney stones\n3. bladder infection\n4. prostatitis\n5. interstitial cystitis\n\ngiven the symptoms and your medical history, we'll need to conduct a physical examination and possibly order some tests to determine the exact cause. is there anything else you'd like to add before we proceed?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "27521106": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "based on the information you've provided, here are some possible diagnoses to consider:\n\n1. congestive heart failure\n2. kidney issues (such as reduced kidney function)\n3. salt intake-related edema\n4. medication side effects (like bumetanide)\n5. gastrointestinal issues (like mild gastritis or indigestion)",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "27539695": {
+        "gt": "Intestinal obstruction",
+        "pred": "thank you for sharing that information. based on what you've told me so far, some potential differential diagnoses include:\n\n1. post-surgical adhesions\n2. irritable bowel syndrome (ibs)\n3. bowel obstruction\n4. gastroesophageal reflux disease (gerd)\n5. functional dyspepsia\n\ngiven the recent surgery and the new onset of symptoms, post-surgical adhesions are a likely possibility. we'll need to monitor your condition and possibly do some tests to confirm the exact cause. would you like to discuss any concerns you have about these possibilities?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "27583710": {
+        "gt": "Myocardial infarction",
+        "pred": "based on the information you've provided, here are the top five differential diagnoses to consider:\n\n1. acute coronary syndrome (e.g., unstable angina, myocardial infarction)\n2. pulmonary embolism\n3. aortic dissection\n4. gastroesophageal reflux disease (gerd) with esophagitis\n5. panic attack or anxiety exacerbation\n\ngiven the severity of your symptoms, it's important we address this urgently. please stay as comfortable as possible while we work on further evaluations.",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "27601386": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "thank you for sharing that. based on the information you've provided so far, the top differential diagnoses include:\n\n1. urinary tract infection (uti)\n2. kidney stones\n3. irritable bowel syndrome (ibs)\n4. gastroesophageal reflux disease (gerd)\n5. inflammation or infection of the bladder (cystitis)\n\nwe will need to do some tests to figure out what might be causing your symptoms. is there anything else you'd like to add before we proceed?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "27675088": {
+        "gt": "Cerebral infarction",
+        "pred": "based on the information you've provided, some possible differential diagnoses include:\n\n1. orthostatic hypotension\n2. medication-induced dizziness\n3. postural tachycardia syndrome\n4. cardiovascular issues related to your heart conditions\n5. medication interaction\n\nwe'll need to do some more tests to determine the exact cause. in the meantime, try to avoid sudden changes in position and stay hydrated. is there anything else you'd like to discuss?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "27700966": {
+        "gt": "Cerebral infarction",
+        "pred": "based on the information you've provided, here are the top five differential diagnoses:\n\n1. **carpal tunnel syndrome**: tingling and weakness in the hand, especially with nighttime symptoms.\n2. **peripheral neuropathy**: may cause tingling and weakness, often associated with diabetes or vitamin deficiencies.\n3. **transient radiculopathy**: temporary irritation or compression of a spinal nerve root.\n4. **vasculitis**: inflammation of blood vessels, which can cause neurological symptoms.\n5. **benign paroxysmal positional vertigo (bppv)**: although primarily affects balance, it can sometimes cause transient neurological symptoms.\n\nwe'll proceed with a thorough examination and any necessary tests to determine the exact cause of your symptoms.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "27775006": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for sharing that information. based on what you've told me so far, some potential differential diagnoses include:\n\n1. fracture of the foot\n2. soft tissue injury\n3. compartment syndrome\n4. peripheral neuropathy\n5. muscle strain or tear\n\nwe'll need to do some further evaluation to determine the exact cause of your symptoms. would you like to proceed with an x-ray to check for a possible fracture?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "27786277": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "thank you for sharing that. based on the information you've provided, here are some possible causes for your symptoms:\n\n1. urinary tract infection (uti)\n2. cystitis\n3. bladder infection\n4. transplant rejection\n5. interstitial cystitis\n\ngiven your history of a kidney transplant, we should consider the possibility of transplant complications. it would be helpful to run some tests to confirm the cause. would you like to proceed with a urine test?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "27809741": {
+        "gt": "Intestinal obstruction",
+        "pred": "based on the information you've provided, here are the top five differential diagnoses:\n\n1. gastrointestinal obstruction\n2. acute pancreatitis\n3. peptic ulcer disease\n4. mesenteric ischemia\n5. adhesions or previous surgical complications\n\ngiven your history of a similar episode requiring surgery, we need to consider the possibility of recurrent gastrointestinal obstruction or complications from previous surgery. we'll need to do some further evaluations to determine the exact cause.",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "27865316": {
+        "gt": "Pneumonia",
+        "pred": "i understand how you might feel. your family history includes heart disease, high blood pressure, and lung issues. your current symptoms, along with your medical history, suggest a few possibilities. let's consider the following differential diagnoses:\n\n1. pneumonia or respiratory infection\n2. gastroesophageal reflux disease (gerd)\n3. side effects from medications, particularly the omeprazole and possibly the tramadol\n4. heart-related issues, given your history of a heart attack\n5. depression or anxiety, considering your mood and fatigue",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "27899561": {
+        "gt": "Myocardial infarction",
+        "pred": "based on the information you've provided, some possible differential diagnoses include:\n\n1. heart failure\n2. pulmonary embolism\n3. chronic obstructive pulmonary disease (copd)\n4. anxiety or panic disorder\n5. gastroesophageal reflux disease (gerd) with aspiration",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "27958985": {
+        "gt": "Myocardial infarction",
+        "pred": "thank you for sharing that. based on the information you've provided so far, the top differential diagnoses include:\n\n1. acute coronary syndrome (acs)\n2. unstable angina\n3. costochondritis\n4. gastroesophageal reflux disease (gerd)\n5. pulmonary embolism\n\nwe will need to conduct further evaluation to determine the exact cause of your symptoms.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "27966517": {
+        "gt": "Pneumonia",
+        "pred": "thank you for sharing that information. based on what you've told me so far, some potential differential diagnoses include:\n\n1. acute exacerbation of chronic obstructive pulmonary disease (copd)\n2. heart failure\n3. pneumonia\n4. gastroesophageal reflux disease (gerd) with aspiration\n5. pulmonary embolism\n\nwe'll need to do some further evaluation to narrow it down. is there anything else you'd like to add before we proceed?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "27984759": {
+        "gt": "Intestinal obstruction",
+        "pred": "gastrointestinal obstruction, appendicitis, peptic ulcer disease, right-sided colitis, gallbladder issues",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "28011287": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "based on the information you've provided, some possible differential diagnoses include:\n\n1. urinary tract infection (uti)\n2. kidney stones\n3. bladder cancer\n4. prostatitis (if you are still sexually active)\n5. hematuria with lower abdominal pain\n\nwe will need to do some further tests to determine the exact cause. is there anything else you'd like to add before we proceed?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "28034852": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "thank you for sharing that. based on the information you've provided, here are some possible causes for your symptoms:\n\n1. **orthostatic hypotension** (low blood pressure when standing)\n2. **medication side effects** (like ativan, benicar, or clonidine)\n3. **dehydration**\n4. **inner ear issues** (like benign paroxysmal positional vertigo)\n5. **transient ischemic attack (tia)** or minor stroke\n\nwe'll need to discuss these possibilities further and possibly run some tests to determine the exact cause. would you like to go ahead with some tests, or do you have any more questions?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "28089723": {
+        "gt": "Pneumonia",
+        "pred": "thank you for sharing that. based on the information you've provided, here are some possible causes for your symptoms:\n\n1. viral upper respiratory infection\n2. bronchitis\n3. gastroesophageal reflux disease (gerd)\n4. musculoskeletal chest pain\n5. pulmonary embolism (though less likely given your symptoms)\n\ngiven your symptoms and medical history, it would be important to monitor your condition. if your symptoms worsen or new symptoms develop, please seek medical attention promptly. we may need to rule out more serious conditions, especially if the chest pain becomes severe or if you develop other concerning symptoms. is there anything else you'd like to add?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "28156396": {
+        "gt": "Pneumonia",
+        "pred": "given your symptoms, medical history, and family history, here are some potential causes we might consider:\n\n1. pneumonia\n2. bronchitis\n3. asthma exacerbation\n4. heart-related issues (like angina)\n5. gastroesophageal reflux disease (gerd)\n\nwe'll need to do some further evaluation to determine the exact cause. is there anything specific you'd like to discuss further?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "28162080": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for sharing that. based on the information you've provided so far, some possible differential diagnoses include:\n\n- transient ischemic attack (tia)\n- vestibular disorder\n- postural hypotension\n- medication side effects\n- cardiovascular event related to your history of atrial fibrillation and heart stent",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "28165143": {
+        "gt": "Cerebral infarction",
+        "pred": "got it. thank you for sharing that. based on the information you've provided so far, some possible differential diagnoses include:\n\n1. stroke (ischemic or hemorrhagic)\n2. bell's palsy\n3. transient ischemic attack (tia)\n4. migraine with aura\n5. vestibular neuritis or labyrinthitis\n\ngiven the symptoms you're experiencing, it would be important to seek medical evaluation promptly.",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "28169254": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "thank you for providing that information. based on what you've shared so far, the top differential diagnoses include:\n\n1. urinary tract infection (uti)\n2. prostatitis\n3. post-procedure complication from prostate biopsy\n4. interstitial cystitis\n5. kidney infection (pyelonephritis)",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "28204588": {
+        "gt": "Myocardial infarction",
+        "pred": "heart-related issues (angina, myocardial infarction), gastrointestinal disorders (peptic ulcer disease, gastritis), anxiety or stress, and musculoskeletal pain.",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "28213778": {
+        "gt": "Pneumonia",
+        "pred": "based on the information you've provided, some possible differential diagnoses include:\n\n1. atrial fibrillation\n2. arrhythmia\n3. anxiety disorder\n4. panic attack\n5. hypertrophic cardiomyopathy",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "28285622": {
+        "gt": "Pneumonia",
+        "pred": "thank you for sharing that. based on the information you've provided, some possible differential diagnoses include:\n\n1. acute exacerbation of copd\n2. pulmonary infection (pneumonia)\n3. medication side effects (especially related to depakote, zyprexa, or other medications)\n4. dehydration\n5. heart failure with preserved ejection fraction (hfpef)\n\nwe will need to explore these possibilities further. is there anything else you'd like to add or any concerns you have?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "28438464": {
+        "gt": "Intestinal obstruction",
+        "pred": "thank you for that information. based on what you've told me so far, here are some possible causes for your symptoms:\n\n1. gastroesophageal reflux disease (gerd)\n2. peptic ulcer disease\n3. inflammatory bowel disease (ibd)\n4. gallbladder issues\n5. functional gastrointestinal disorder (fgid)\n\nwe will need to consider these possibilities and possibly do some further tests to narrow it down. in the meantime, try to stay hydrated and avoid spicy or fatty foods. is there anything else you'd like to add or any specific concerns you have?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "28523522": {
+        "gt": "Intestinal obstruction",
+        "pred": "right-sided abdominal pain with nausea and vomiting, ibs flare-up, prostatitis, appendicitis, or kidney stones.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "28633469": {
+        "gt": "Intestinal obstruction",
+        "pred": "thank you for sharing that. based on the information you've provided, here are some possible causes for your stomach pain:\n\n1. gastroenteritis\n2. peptic ulcer\n3. lactose intolerance (since you mentioned ham)\n4. irritable bowel syndrome\n5. food poisoning\n\nwould you like to discuss any of these further or do you have any other concerns?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "28633958": {
+        "gt": "Intestinal obstruction",
+        "pred": "based on the information you've provided, some possible differential diagnoses include:\n\n1. acute gastroenteritis\n2. peptic ulcer disease\n3. irritable bowel syndrome\n4. gastroesophageal reflux disease (gerd)\n5. adhesive small bowel obstruction",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "28716121": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "based on the information you've provided, the top five differential diagnoses for your symptoms could include:\n\n1. osteoarthritis\n2. peripheral artery disease (pad)\n3. fibromyalgia\n4. musculoskeletal strain or injury\n5. viral myositis or other mild infections\n\nthese possibilities will be further explored during our follow-up appointment.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "28738962": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "of course, we'll need to address this properly. based on what you've described, some possible differential diagnoses include kidney infection, pyelonephritis, or possibly a deep vein thrombosis with cellulitis. we'll need to run some tests to confirm. \n\nwould you like to discuss these possibilities further or do you have any other concerns?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "28831370": {
+        "gt": "Intestinal obstruction",
+        "pred": "gastroenteritis, irritable bowel syndrome (ibs), constipation with vomiting, adhesive small bowel obstruction, thyroid-related gastrointestinal symptoms",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "28932307": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for sharing that with me. based on the information you've provided, the top differential diagnoses to consider are:\n\n1. post-stroke syndrome\n2. transient ischemic attack (tia)\n3. peripheral neuropathy\n4. multiple sclerosis\n5. musculoskeletal issues affecting the right leg",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "29001930": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "thank you for sharing that information. based on what you've described, some possible differential diagnoses include:\n\n1. kidney infection (pyelonephritis)\n2. appendicitis\n3. gastroenteritis\n4. lumbar disc herniation\n5. pelvic inflammatory disease (pid)\n\ngiven the combination of back pain, fever, nausea, vomiting, and abdominal pain, it would be important to rule out conditions like kidney infection or appendicitis, which can be serious. would you like to discuss these further or do you have any questions?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "29114252": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for sharing that. based on the information you've provided so far, some possible differential diagnoses include:\n\n1. transient ischemic attack (tia)\n2. posterior reversible encephalopathy syndrome (pres)\n3. benign episodic exotropia\n4. medication side effect\n5. ocular muscle imbalance or strain\n\nwe'll need to consider these possibilities further. is there anything else you'd like to add or ask about?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "29273922": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for sharing that information. based on what you've described, some possible differential diagnoses include:\n\n1. transient ischemic attack (tia)\n2. peripheral neuropathy\n3. stroke\n4. carpal tunnel syndrome\n5. multiple sclerosis\n\ngiven your history and symptoms, we need to rule out more serious conditions like stroke or tia. we may need to do some tests to confirm the cause. would you like to discuss this further or have any questions?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "29301234": {
+        "gt": "Myocardial infarction",
+        "pred": "thank you for sharing that information. based on what you've told me so far, some potential differential diagnoses include:\n\n1. angina\n2. unstable angina\n3. myocardial infarction (heart attack)\n4. gastroesophageal reflux disease (gerd)\n5. pericarditis\n\ngiven the nature of your symptoms, it's important that we proceed carefully. we'll need to run some tests to determine the exact cause. can you tell me if there's anything else you're worried about or any other questions you have?",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "29344969": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for sharing that information. based on what you've described, some possible differential diagnoses include:\n\n- cervical radiculopathy\n- brachial plexus injury\n- stroke or transient ischemic attack (tia)\n- peripheral neuropathy\n- muscle strain or injury",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "29347880": {
+        "gt": "Pneumonia",
+        "pred": "thank you for sharing that information. based on what you've told me so far, some potential differential diagnoses include:\n\n1. gastroesophageal reflux disease (gerd)\n2. costochondritis\n3. pleurisy\n4. peptic ulcer disease\n5. pulmonary embolism\n\nwe'll need to explore these further with more tests and possibly some diagnostic imaging if necessary. is there anything else you'd like to add before we proceed?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "29378580": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for sharing that. based on the information you've provided, some possible differential diagnoses include:\n\n1. stroke or transient ischemic attack (tia)\n2. multiple sclerosis\n3. peripheral neuropathy\n4. migraine with aura\n5. venous thromboembolism\n\nwe'll need to do some tests to narrow down the possibilities. is there anything else you'd like to add or ask about?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "29412428": {
+        "gt": "Urinary tract infection group (including UTI, pyelonephritis and cystitis)",
+        "pred": "gastroenteritis, peptic ulcer disease, appendicitis, kidney stones, irritable bowel syndrome",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "29480102": {
+        "gt": "Intestinal obstruction",
+        "pred": "thank you for sharing that information. based on what you've described, some possible differential diagnoses include:\n\n[irritable bowel syndrome (ibs)], [appendicitis], [gastroenteritis], [right-sided diverticulitis], [kidney stones]\n\nwe'll need to consider these possibilities further. is there anything else you'd like to add or any questions you have?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "29488199": {
+        "gt": "Myocardial infarction",
+        "pred": "thank you for providing all this information. based on what you've told me, the top differential diagnoses to consider are:\n\n1. gastroesophageal reflux disease (gerd)\n2. costochondritis\n3. myocardial infarction (heart attack)\n4. pulmonary embolism\n5. musculoskeletal pain",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "29600846": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for sharing that. based on what you've told me so far, some possible causes for your symptoms could include a transient ischemic attack (tia), a stroke, or a condition affecting the muscles or nerves in your arm. let's also consider if there might be any issues related to your copd or heart disease. \n\ngiven the information you've provided, the top differential diagnoses are:\n1. transient ischemic attack (tia)\n2. stroke\n3. myopathy or neuropathy\n4. musculoskeletal issue\n5. cardiac-related symptomatology",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "29604798": {
+        "gt": "Pneumonia",
+        "pred": "thank you for sharing that information. based on what you've described, some possible differential diagnoses include:\n\n1. heart failure\n2. pulmonary embolism\n3. gastrointestinal obstruction\n4. dehydration\n5. acute exacerbation of chronic obstructive pulmonary disease (copd)\n\ngiven your symptoms and medical history, we will need to conduct further assessments to determine the exact cause. would you like to discuss any concerns you have about these possibilities?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "29632784": {
+        "gt": "Intestinal obstruction",
+        "pred": "gastroenteritis, adhesive small bowel obstruction, postoperative complications, irritable bowel syndrome, peptic ulcer disease",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "29656903": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for that information. taking aspirin can sometimes affect blood clotting and might be a factor, but it's not usually associated with facial nerve issues directly. given your symptoms and history, here are some potential causes we should consider:\n\n1. **bell's palsy**: a sudden weakness or paralysis of one side of the face.\n2. **trigeminal neuralgia**: painful episodes affecting the trigeminal nerve.\n3. **facial nerve infection**: such as herpes zoster (shingles) affecting the facial nerve.\n4. **migraine**: sometimes associated with neurological symptoms.\n5. **stroke**: although less likely given the sudden onset, it's important to rule out.\n\nwe'll need to do some tests to confirm the exact cause. in the meantime, try to stay calm, and we'll proceed with the necessary evaluations.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "29713160": {
+        "gt": "Intestinal obstruction",
+        "pred": "thank you for sharing that information. based on what you've described, some possible differential diagnoses include:\n\n- acute appendicitis\n- gastroenteritis\n- mesenteric adenitis\n- omental infarction\n- diverticulitis\n- ureteral colic\n\ngiven the severity and location of your pain, it would be important to have a thorough evaluation, possibly including blood tests and imaging studies. please let me know if you have any other concerns or questions.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "29743827": {
+        "gt": "Cerebral infarction",
+        "pred": "thank you for sharing that information. based on what you've described, some possible differential diagnoses include:\n\n1. transient ischemic attack (tia)\n2. trigeminal neuralgia\n3. migraine with aura\n4. diabetic neuropathy\n5. vestibular migraine\n\ngiven the nature of your symptoms, it would be important to rule out a tia, which is a serious condition. we'll need to consider further evaluation and possibly imaging studies to determine the exact cause.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "29780647": {
+        "gt": "Myocardial infarction",
+        "pred": "based on what you've told me, some possible differential diagnoses include:\n\n1. acute coronary syndrome (e.g., myocardial infarction, unstable angina)\n2. gastroesophageal reflux disease (gerd)\n3. musculoskeletal pain\n4. anxiety or panic attack\n5. pulmonary embolism\n\ngiven the severity and location of your symptoms, it's important we address this urgently. please stay as comfortable as possible while we wait for further evaluation.",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "29804287": {
+        "gt": "Cerebral infarction",
+        "pred": "it's important to consider all possibilities. given your symptoms and medical history, some differential diagnoses could include transient ischemic attack (tia), diabetic retinopathy, or medication side effects. we'll need to investigate further to determine the exact cause. is there anything else you'd like to add before we discuss this more?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "29815513": {
+        "gt": "Myocardial infarction",
+        "pred": "based on the information you've provided, here are the top five differential diagnoses:\n\n1. **gastroenteritis** - caused by a viral or bacterial infection, leading to abdominal pain, nausea, vomiting, and diarrhea.\n2. **peptic ulcer disease** - caused by stomach acid and pepsin, leading to upper abdominal pain, nausea, and vomiting.\n3. **acute pancreatitis** - caused by inflammation of the pancreas, leading to severe abdominal pain, nausea, and vomiting.\n4. **cardiac issues** - such as angina or myocardial infarction, despite the pain being less severe, cannot be completely ruled out due to the initial chest pain.\n5. **cholecystitis** - inflammation of the gallbladder, leading to right upper quadrant pain, nausea, and vomiting.\n\ngiven your symptoms, it's important to have further evaluation and appropriate testing to confirm the exact cause.",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "29847993": {
+        "gt": "Pneumonia",
+        "pred": "thank you for sharing that. based on the information you've provided, here are some possible causes for your symptoms:\n\n1. **coronary artery disease**\n2. **aortic dissection**\n3. **pulmonary embolism**\n4. **pericarditis**\n5. **myocardial infarction**\n\ngiven the severity and nature of your symptoms, it's important to be evaluated by a healthcare provider promptly. we'll need to run some tests to determine the exact cause. is there anything else you'd like to discuss or ask about?",
+        "answer": "N",
+        "raw_answer": "N",
+        "correct": false
+    },
+    "29945704": {
+        "gt": "Cerebral infarction",
+        "pred": "based on the information you've provided, some possible differential diagnoses include:\n\n1. peripheral neuropathy\n2. diabetic neuropathy\n3. venous insufficiency\n4. muscular weakness due to medication side effects\n5. cerebrovascular accident (stroke) or transient ischemic attack (tia)",
+        "answer": "Y",
+        "raw_answer": "Y",
+        "correct": true
+    },
+    "summary": {
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "base_url": "http://localhost:8001/v1",
+        "num_evaluated": 170,
+        "accuracy": 0.35294117647058826
+    }
+}

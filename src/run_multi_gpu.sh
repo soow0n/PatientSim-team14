@@ -136,22 +136,14 @@ cleanup_chunks() {
 VLLM_PIDS=()
 
 vllm_ready() {
-  # Use a longer timeout (10s) so a busy-but-alive server still passes
-  local port=$1
-  $PYTHON -c "
-import urllib.request, json, sys
-try:
-    r = urllib.request.urlopen('http://localhost:$port/v1/models', timeout=10)
-    d = json.loads(r.read())
-    sys.exit(0 if d.get('data') else 1)
-except:
-    sys.exit(1)
-" 2>/dev/null
+  # Just check that the /v1/models endpoint returns HTTP 2xx — no JSON parsing needed
+  curl -sf --max-time 10 "http://localhost:${1}/v1/models" > /dev/null 2>&1
 }
 
 port_pid() {
-  # Return PID of the process bound to a TCP port, or empty string
-  ss -tlnp 2>/dev/null | grep ":${1} " | grep -oP 'pid=\K[0-9]+' | head -1
+  # Return PID of the process bound to a TCP port, or empty string.
+  # Never exits non-zero — grep returning 1 (no match) is a valid "free port" result.
+  ss -tlnp 2>/dev/null | grep ":${1} " | grep -oP 'pid=\K[0-9]+' | head -1 || true
 }
 
 kill_port() {

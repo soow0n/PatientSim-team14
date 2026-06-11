@@ -15,6 +15,9 @@ data:
   max_behavior_cues: null
   patient_prompt_file: initial_system_patient_w_persona
   doctor_prompt_file: initial_system_doctor
+  use_pregenerated_cue: false
+  nonverbal_cue_file: null
+  num_nonverbal_cues: 2
 
 
 patient_agent:
