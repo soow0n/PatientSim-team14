@@ -1,0 +1,18 @@
+defaults:
+  - base
+  - _self_
+
+experiment:
+  condition_name: self_behavior
+  exp_name: self_behavior
+
+data:
+  patient_prompt_file: initial_system_patient_w_behavior
+  doctor_prompt_file: initial_system_doctor_behavior
+
+patient_agent:
+  preserve_parenthetical_actions: true
+  keep_behavior_prefix_in_context: false
+
+doctor_agent:
+  strip_historical_parenthetical_actions: true

@@ -26,7 +26,7 @@ if AZURE_OPENAI_KEY != "":
 if GENAI_API_KEY != "":
     gen_client = genai.Client(vertexai=True, api_key=GENAI_API_KEY, http_options=HttpOptions(api_version="v1"))
 
-time_gap = {"gpt-4": 3}
+time_gap = {"gpt-4": 3, "gpt-4o": 3, "gpt-4o-mini": 3}
 
 
 def get_answer(response):
@@ -201,7 +201,7 @@ def vllm_response(message: list, model=None, temperature=0, seed=42, **kwargs):
         "Qwen/Qwen2.5-7B-Instruct",
         "deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
     ]
-    time.sleep(time_gap.get(model, 3))
+    time.sleep(time_gap.get(model, 0))
 
     try:
         return vllm_client.chat.completions.create(

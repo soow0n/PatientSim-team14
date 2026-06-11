@@ -3,3 +3,4 @@ __pycache__
 data
 results
 google_credentials.json
+conda_env
